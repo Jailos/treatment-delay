@@ -5,7 +5,7 @@ This repository contains the scripts used for the manuscript:
 
 ## Structure
 - `pipeline/` – cleaned and modular R scripts
-  - `001_master_clean_v2.R` is the entry point
+  - `001_master_clean.R` is the entry point
   - numbered scripts (01–07) are individual components
 - `data/` – no raw DHS/MICS data included (see below)
 - `output/` – generated figures and tables
@@ -21,13 +21,13 @@ This repository contains the scripts used for the manuscript:
 ## How to Run
 1. Clone this repo:
    ```bash
-   # git clone https://github.com/jailos1/treatment-delay-reproducibility.git
-   git clone https://github.com/jailos1/treatment-delay.git
+
+   git clone https://github.com/jailos/treatment-delay.git
    ```
 2. Open R and set the working directory to the repo root.
 3. Run:
    ```r
-   source("pipeline/001_master_clean_v2.R")
+   source("pipeline/001_master_clean.R")
    ```
 
 ## Requirements
